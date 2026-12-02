@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrangeHRM RPA Automation Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>OrangeHRM Automation Dashboard</h1>
+            <p class="subtitle">Dashboard-Driven RPA Workflow for OrangeHRM</p>
+        </header>
+
+        <main class="main-grid">
+            <section class="card form-card">
+                <h2>Automation Configuration</h2>
+                <form action="{{ url_for('run_automation') }}" method="POST" id="automation-form">
+                    <fieldset class="form-section">
+                        <legend>Login Credentials</legend>
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input
+                                type="text"
+                                id="username"
+                                name="username"
+                                placeholder="Enter OrangeHRM username (e.g. Admin)"
+                                value="{{ form_data.username if form_data else '' }}"
+                                required
+                                autocomplete="username"
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter OrangeHRM password"
+                                required
+                                autocomplete="current-password"
+                            >
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-section">
+                        <legend>Employee Details</legend>
+                        <div class="form-group">
+                            <label for="first_name">First Name</label>
+                            <input
+                                type="text"
+                                id="first_name"
+                                name="first_name"
+                                placeholder="Enter employee first name"
+                                value="{{ form_data.first_name if form_data else '' }}"
+                                required
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="last_name">Last Name</label>
+                            <input
+                                type="text"
+                                id="last_name"
+                                name="last_name"
+                                placeholder="Enter employee last name"
+                                value="{{ form_data.last_name if form_data else '' }}"
+                                required
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="employee_id">Employee ID</label>
+                            <input
+                                type="text"
+                                id="employee_id"
+                                name="employee_id"
+                                placeholder="Enter employee ID (e.g. 9042)"
+                                value="{{ form_data.employee_id if form_data else '' }}"
+                                required
+                            >
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="btn-submit" id="submit-btn">
+                        Submit &amp; Run Automation
+                    </button>
+                </form>
+            </section>
+
+            <section class="card result-card">
+                <h2>Automation Result</h2>
+                {% if result %}
+                    <div class="status-banner {{ 'status-success' if result.success else 'status-failure' }}">
+                        <strong>Status:</strong> {{ result.status }}
+                    </div>
+                    <p class="result-message">{{ result.message }}</p>
+
+                    <div class="result-details">
+                        <h3>Inserted Employee Information</h3>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <th>First Name</th>
+                                    <td>{{ result.first_name }}</td>
+                                </tr>
+                                <tr>
+                                    <th>Last Name</th>
+                                    <td>{{ result.last_name }}</td>
+                                </tr>
+                                <tr>
+                                    <th>Employee ID</th>
+                                    <td>{{ result.employee_id }}</td>
+                                </tr>
+                                {% if result.success and result.csv_path %}
+                                <tr>
+                                    <th>Extracted CSV</th>
+                                    <td>{{ result.csv_path }} ({{ result.extracted_count }} records)</td>
+                                </tr>
+                                {% endif %}
+                            </tbody>
+                        </table>
+
+                        {% if result.success and result.csv_path %}
+                        <div class="download-actions">
+                            <a href="{{ url_for('download_csv') }}" class="btn-download" id="download-csv-btn">
+                                Download CSV
+                            </a>
+                        </div>
+                        {% endif %}
+                    </div>
+                {% else %}
+                    <div class="empty-state">
+                        <p>No automation run yet.</p>
+                        <p class="hint">Enter the OrangeHRM login credentials and employee details, then click <strong>Submit &amp; Run Automation</strong>.</p>
+                    </div>
+                {% endif %}
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const form = document.getElementById('automation-form');
+        const submitBtn = document.getElementById('submit-btn');
+        form.addEventListener('submit', function () {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Running Automation... Please Wait';
+        });
+    </script>
+</body>
+</html>

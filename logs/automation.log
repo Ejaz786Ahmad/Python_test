@@ -1,0 +1,198 @@
+2026-12-02 18:58:31 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 18:58:32 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 18:58:37 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 18:58:37 [INFO] Step 2: Attempting login for username 'Admin' (password masked).
+2026-12-02 18:58:42 [INFO] Login verified successfully.
+2026-12-02 18:58:42 [INFO] Step 3: Navigating to PIM section.
+2026-12-02 18:58:49 [INFO] Navigated to PIM section successfully.
+2026-12-02 18:58:49 [INFO] Step 4: Adding new employee (First Name: 'Rohan', Last Name: 'Verma', Employee ID: '95689').
+2026-12-02 18:58:56 [ERROR] Automation failed: Message: element click intercepted: Element <input data-v-1f99f73c="" class="oxd-input oxd-input--active orangehrm-firstname" name="firstName" placeholder="First Name"> is not clickable at point (677, 270). Other element would receive the click: <div data-v-d5bfe35b="" class="oxd-form-loader">...</div>
+  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6f3fc0f05]
+	(No symbol) [0x7ff6f3ec1db0]
+	(No symbol) [0x7ff6f3d43433]
+	(No symbol) [0x7ff6f458bee2]
+	(No symbol) [0x7ff6f458a4fa]
+	(No symbol) [0x7ff6f45883ef]
+	(No symbol) [0x7ff6f4587b80]
+	(No symbol) [0x7ff6f457c802]
+	(No symbol) [0x7ff6f4598fea]
+	(No symbol) [0x7ff6f457c249]
+	(No symbol) [0x7ff6f457c1e0]
+	(No symbol) [0x7ff6f3d75b01]
+	(No symbol) [0x7ff6f3d5bea1]
+	(No symbol) [0x7ff6f3d5d1d3]
+	(No symbol) [0x7ff6f4460f0f]
+	(No symbol) [0x7ff6f4487638]
+	(No symbol) [0x7ff6f447af28]
+	(No symbol) [0x7ff6f40de62e]
+	(No symbol) [0x7ff6f3ed16f3]
+	(No symbol) [0x7ff6f3ecc304]
+	(No symbol) [0x7ff6f3ecc494]
+	(No symbol) [0x7ff6f3eb509c]
+	(No symbol) [0x7ffc78b4dda7]
+	(No symbol) [0x7ffc7a299c6c]
+
+2026-12-02 18:58:58 [INFO] Browser closed and resources released.
+2026-12-02 18:59:26 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 18:59:26 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 18:59:31 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 18:59:31 [INFO] Step 2: Attempting login for username 'Admin' (password masked).
+2026-12-02 18:59:38 [INFO] Login verified successfully.
+2026-12-02 18:59:38 [INFO] Step 3: Navigating to PIM section.
+2026-12-02 18:59:44 [INFO] Navigated to PIM section successfully.
+2026-12-02 18:59:44 [INFO] Step 4: Adding new employee (First Name: 'Rohan', Last Name: 'Verma', Employee ID: '96720').
+2026-12-02 18:59:55 [INFO] Add Employee form submitted.
+2026-12-02 18:59:55 [INFO] Step 5: Verifying employee creation on Personal Details page.
+2026-12-02 18:59:56 [INFO] Employee creation verified: First Name='Rohan', Last Name='Verma', Employee ID='96720'.
+2026-12-02 18:59:56 [INFO] Step 6: Navigating to Employee List and extracting employee data.
+2026-12-02 19:00:02 [INFO] CSV generated at 'c:\Users\reyaz\Desktop\PYTHON_TEST\data\employees.csv' with 50 employee records.
+2026-12-02 19:00:02 [INFO] Step 7: Logging out of OrangeHRM.
+2026-12-02 19:00:04 [INFO] Logged out successfully.
+2026-12-02 19:00:04 [INFO] Automation workflow completed successfully.
+2026-12-02 19:00:06 [INFO] Browser closed and resources released.
+2026-12-02 19:00:08 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:00:09 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:00:16 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 19:00:16 [INFO] Step 2: Attempting login for username 'InvalidUser' (password masked).
+2026-12-02 19:00:17 [ERROR] Automation failed: Login failure: Invalid credentials
+2026-12-02 19:00:20 [INFO] Browser closed and resources released.
+2026-12-02 19:05:45 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:05:47 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:05:51 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 19:05:51 [INFO] Step 2: Attempting login for username 'Admin' (password masked).
+2026-12-02 19:05:53 [INFO] Login verified successfully.
+2026-12-02 19:05:53 [INFO] Step 3: Navigating to PIM section.
+2026-12-02 19:05:55 [INFO] Navigated to PIM section successfully.
+2026-12-02 19:05:55 [INFO] Step 4: Adding new employee (First Name: 'Reyaz', Last Name: 'Ahmad', Employee ID: '98761').
+2026-12-02 19:06:02 [INFO] Add Employee form submitted.
+2026-12-02 19:06:02 [INFO] Step 5: Verifying employee creation on Personal Details page.
+2026-12-02 19:06:03 [INFO] Employee creation verified: First Name='Reyaz', Last Name='Ahmad', Employee ID='98761'.
+2026-12-02 19:06:03 [INFO] Step 6: Navigating to Employee List and extracting employee data.
+2026-12-02 19:06:06 [INFO] CSV generated at 'C:\Users\reyaz\Desktop\PYTHON_TEST\data\employees.csv' with 6 employee records.
+2026-12-02 19:06:06 [INFO] Step 7: Logging out of OrangeHRM.
+2026-12-02 19:06:07 [INFO] Logged out successfully.
+2026-12-02 19:06:07 [INFO] Automation workflow completed successfully.
+2026-12-02 19:06:10 [INFO] Browser closed and resources released.
+2026-12-02 19:16:40 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:16:42 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:16:45 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 19:16:45 [INFO] Step 2: Attempting login for username 'Admin' (password masked).
+2026-12-02 19:16:47 [INFO] Login verified successfully.
+2026-12-02 19:16:47 [INFO] Step 3: Navigating to PIM section.
+2026-12-02 19:17:06 [ERROR] Automation failed: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff667900f05]
+	(No symbol) [0x7ff667801db0]
+	(No symbol) [0x7ff667683433]
+	(No symbol) [0x7ff667677d7f]
+	(No symbol) [0x7ff667689a4d]
+	(No symbol) [0x7ff6676b1546]
+	(No symbol) [0x7ff6676b583f]
+	(No symbol) [0x7ff66769bea1]
+	(No symbol) [0x7ff66769d1d3]
+	(No symbol) [0x7ff667da0f0f]
+	(No symbol) [0x7ff667dc7638]
+	(No symbol) [0x7ff667dbaf28]
+	(No symbol) [0x7ff667a1e62e]
+	(No symbol) [0x7ff6678116f3]
+	(No symbol) [0x7ff66780c304]
+	(No symbol) [0x7ff66780c494]
+	(No symbol) [0x7ff6677f509c]
+	(No symbol) [0x7ffc78b4dda7]
+	(No symbol) [0x7ffc7a299c6c]
+
+2026-12-02 19:17:08 [INFO] Browser closed and resources released.
+2026-12-02 19:17:15 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:17:16 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:17:21 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 19:17:21 [INFO] Step 2: Attempting login for username 'Admin' (password masked).
+2026-12-02 19:17:24 [INFO] Login verified successfully.
+2026-12-02 19:17:24 [INFO] Step 3: Navigating to PIM section.
+2026-12-02 19:17:44 [ERROR] Automation failed: PIM navigation failure: Could not open PIM section.
+2026-12-02 19:17:46 [INFO] Browser closed and resources released.
+2026-12-02 19:19:22 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:19:23 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:19:27 [ERROR] Automation failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=158.0.8127.38)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff667900f05]
+	(No symbol) [0x7ff667801db0]
+	(No symbol) [0x7ff667683433]
+	(No symbol) [0x7ff667670a72]
+	(No symbol) [0x7ff6676b14f6]
+	(No symbol) [0x7ff6676b583f]
+	(No symbol) [0x7ff66769bea1]
+	(No symbol) [0x7ff66769d1d3]
+	(No symbol) [0x7ff667da0f0f]
+	(No symbol) [0x7ff667dc7638]
+	(No symbol) [0x7ff667dbaf28]
+	(No symbol) [0x7ff667a1e62e]
+	(No symbol) [0x7ff6678116f3]
+	(No symbol) [0x7ff66780c304]
+	(No symbol) [0x7ff66780c494]
+	(No symbol) [0x7ff6677f509c]
+	(No symbol) [0x7ffc78b4dda7]
+	(No symbol) [0x7ffc7a299c6c]
+
+2026-12-02 19:19:29 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:19:30 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:19:54 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 19:19:54 [INFO] Step 2: Attempting login for username 'Admin' (password masked).
+2026-12-02 19:19:56 [INFO] Login verified successfully.
+2026-12-02 19:19:56 [INFO] Step 3: Navigating to PIM section.
+2026-12-02 19:19:58 [INFO] Navigated to PIM section successfully.
+2026-12-02 19:19:58 [INFO] Step 4: Adding new employee (First Name: 'Rohan', Last Name: 'Verma', Employee ID: '88788').
+2026-12-02 19:20:06 [INFO] Add Employee form submitted.
+2026-12-02 19:20:06 [INFO] Step 5: Verifying employee creation on Personal Details page.
+2026-12-02 19:20:08 [INFO] Employee creation verified: First Name='Rohan', Last Name='Verma', Employee ID='88788'.
+2026-12-02 19:20:08 [INFO] Step 6: Navigating to Employee List and extracting employee data.
+2026-12-02 19:20:13 [ERROR] Automation failed: Employee data extraction/CSV failure: [Errno 13] Permission denied: 'c:\\Users\\reyaz\\Desktop\\PYTHON_TEST\\data\\employees.csv'
+2026-12-02 19:20:15 [INFO] Browser closed and resources released.
+2026-12-02 19:24:06 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:24:07 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:24:15 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 19:24:15 [INFO] Step 2: Attempting login for username 'Admin' (password masked).
+2026-12-02 19:24:17 [INFO] Login verified successfully.
+2026-12-02 19:24:17 [INFO] Step 3: Navigating to PIM section.
+2026-12-02 19:24:18 [INFO] Navigated to PIM section successfully.
+2026-12-02 19:24:18 [INFO] Step 4: Adding new employee (First Name: 'Rohan', Last Name: 'Verma', Employee ID: '97123').
+2026-12-02 19:24:26 [INFO] Add Employee form submitted.
+2026-12-02 19:24:26 [INFO] Step 5: Verifying employee creation on Personal Details page.
+2026-12-02 19:24:27 [INFO] Employee creation verified: First Name='Rohan', Last Name='Verma', Employee ID='97123'.
+2026-12-02 19:24:27 [INFO] Step 6: Navigating to Employee List and extracting employee data.
+2026-12-02 19:24:34 [INFO] CSV generated at 'c:\Users\reyaz\Desktop\PYTHON_TEST\data\employees.csv' with 50 employee records.
+2026-12-02 19:24:34 [INFO] Step 7: Logging out of OrangeHRM.
+2026-12-02 19:24:36 [INFO] Logged out successfully.
+2026-12-02 19:24:36 [INFO] Automation workflow completed successfully.
+2026-12-02 19:24:38 [INFO] Browser closed and resources released.
+2026-12-02 19:24:39 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:24:40 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:24:48 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 19:24:48 [INFO] Step 2: Attempting login for username 'InvalidUser' (password masked).
+2026-12-02 19:24:50 [ERROR] Automation failed: Login failure: Invalid credentials
+2026-12-02 19:24:52 [INFO] Browser closed and resources released.
+2026-12-02 19:26:20 [INFO] Initializing Chrome browser for OrangeHRM automation.
+2026-12-02 19:26:21 [INFO] Step 1: Opening OrangeHRM website: https://opensource-demo.orangehrmlive.com
+2026-12-02 19:26:25 [INFO] OrangeHRM login page loaded successfully.
+2026-12-02 19:26:25 [INFO] Step 2: Attempting login for username 'Admin' (password masked).
+2026-12-02 19:26:27 [INFO] Login verified successfully.
+2026-12-02 19:26:27 [INFO] Step 3: Navigating to PIM section.
+2026-12-02 19:26:28 [INFO] Navigated to PIM section successfully.
+2026-12-02 19:26:28 [INFO] Step 4: Adding new employee (First Name: 'EJAZ', Last Name: 'AHMAD', Employee ID: '98769').
+2026-12-02 19:26:36 [INFO] Add Employee form submitted.
+2026-12-02 19:26:36 [INFO] Step 5: Verifying employee creation on Personal Details page.
+2026-12-02 19:26:37 [INFO] Employee creation verified: First Name='EJAZ', Last Name='AHMAD', Employee ID='98769'.
+2026-12-02 19:26:37 [INFO] Step 6: Navigating to Employee List and extracting employee data.
+2026-12-02 19:26:43 [INFO] CSV generated at 'C:\Users\reyaz\Desktop\PYTHON_TEST\data\employees.csv' with 50 employee records.
+2026-12-02 19:26:43 [INFO] Step 7: Logging out of OrangeHRM.
+2026-12-02 19:26:44 [INFO] Logged out successfully.
+2026-12-02 19:26:44 [INFO] Automation workflow completed successfully.
+2026-12-02 19:26:47 [INFO] Browser closed and resources released.
